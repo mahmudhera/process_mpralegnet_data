@@ -12,3 +12,4 @@ In all cases, there are three conditions. So, one sequences in the fasta file ex
 1. In WTC11: fasta id: `ENSG00000109047_R`, ids in the activity file: `ENSG00000109047_R`
 
 # Need to write the processing using these (very weird) mapping
+Should be a very simple parsing and merging.
