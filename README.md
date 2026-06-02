@@ -13,3 +13,11 @@ In all cases, there are three conditions. So, one sequences in the fasta file ex
 
 # Need to write the processing using these (very weird) mapping
 Should be a very simple parsing and merging.
+
+# Merge by aggregates
+Each tested sequence has log2 reading from up to three replicates. The following merges them.
+```
+python aggregate_across_replicates.py -i data/k562_activity_of_sequences.tsv -o data/k562_aggregated.tsv --on-bad-count keep
+python aggregate_across_replicates.py -i data/hepg2_activity_of_sequences.tsv -o data/hepg2_aggregated.tsv --on-bad-count keep
+python aggregate_across_replicates.py -i data/wtc11_activity_of_sequences.tsv -o data/wtc11_aggregated.tsv --on-bad-count keep
+```
